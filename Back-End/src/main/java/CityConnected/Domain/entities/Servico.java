@@ -1,6 +1,9 @@
 package CITYCONNECTED.entities;
 
 import java.util.UUID;
+
+//Serviço oferecido (ex: encanamento, eletricista, limpeza).
+
 public class Servico {
     
     private final UUID id;

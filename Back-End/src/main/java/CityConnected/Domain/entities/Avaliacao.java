@@ -3,6 +3,9 @@ package CITYCONNECTED.entities;
 import CITYCONNECTED.enums.StatusAtendimento;
 import CITYCONNECTED.exceptions.DomainException;
 import CITYCONNECTED.valueobjects.Rating;
+
+// Avaliação só nasce a partir de um atendimento concluído.
+
 public class Avaliacao {
 
     private final UUID id;

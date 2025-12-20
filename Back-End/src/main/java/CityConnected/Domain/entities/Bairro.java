@@ -1,6 +1,10 @@
 package CITYCONNECTED.entities;
 
 import java.util.UUID;
+
+//representa um bairro na cidade.
+// importante para regra de cobertura.
+
 public class Bairro {
     
     private final UUID id;

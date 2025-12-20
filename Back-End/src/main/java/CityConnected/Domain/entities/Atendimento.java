@@ -4,6 +4,10 @@ import CITYCONNECTED.enums.StatusAtendimento;
 import CITYCONNECTED.exceptions.DomainException;
 
 import java.util.UUID;  
+
+// Atendimento é onde a regra de negócio acontece.
+// Representa a interação entre cliente e prestador.   
+
 public class Atendimento {
     
     private final UUID id;

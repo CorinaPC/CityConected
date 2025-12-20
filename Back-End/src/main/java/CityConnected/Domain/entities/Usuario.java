@@ -5,6 +5,11 @@ import CITYCONNECTED.valueobjects.Email;
 
 import java.util.UUID;
 
+//* Entidade Usuário
+//* Identificada por UUID.
+//* Possui nome, email, senha (hash) e tipo (morador/prestador).
+//
+
 public class Usuario {
     
     private final UUID id;

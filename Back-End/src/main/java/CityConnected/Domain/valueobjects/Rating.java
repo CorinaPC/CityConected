@@ -2,6 +2,8 @@ package CITYCONNECTED.valueobjects;
 
 import CITYCONNECTED.exceptions.DomainException;
 
+// Nota de avaliação (0 a 5).
+
 public class Rating {
 
     private final double valor;

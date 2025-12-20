@@ -2,6 +2,11 @@ package CITYCONNECTED.valueobjects;
 
 import CITYCONNECTED.exceptions.DomainException;
 
+//
+//* Cpf como Value Object.
+//* Regra encapsulada, não espalhada.
+//
+
 public class CPf {
 
     private final String numero;

@@ -2,6 +2,10 @@ package CITYCONNECTED.valueobjects;
 
 import CITYCONNECTED.exceptions.DomainException;
 
+//
+//* Value Object: representa um email.
+//* não tem identidade, só valor.
+//
 public class Email {
 
     private String endereco;

@@ -6,6 +6,9 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.UUID;
 
+//Prestador é um aggregate
+//Centraliz a serviços, bairros atendidos e rating
+
 public class Prestador {
     
     private final UUID id;
